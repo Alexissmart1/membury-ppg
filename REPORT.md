@@ -1,10 +1,10 @@
 # Forecast history report
 
-Private test report, not linked from the website. Generated 2026-11-30T15:18Z. Covers the last 30 days.
+Private test report, not linked from the website. Generated 2026-12-01T06:47Z. Covers the last 30 days.
 
 **Observations:** METARs from EGVN (RAF Brize Norton, about 30 km from Membury). Forecasts are for Membury, so some difference is expected from the distance alone. METAR wind is a 10-minute average at 10 m; gusts are only reported when they are significant, otherwise the average wind is used as the gust.
 
-**Forecast rows logged:** 738. **Matched with an observation:** 370. **Observations from EGVN:** 529.
+**Forecast rows logged:** 746. **Matched with an observation:** 374. **Observations from EGVN:** 535.
 
 
 ## Average wind: forecast error by distance ahead (mph)
@@ -14,11 +14,11 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
 | 3 h | +1.3 / 2.7 / 40 | +1.3 / 2.7 / 40 | +1.5 / 2.4 / 40 | +2.4 / 2.8 / 40 |
-| 12 h | +1.3 / 2.8 / 48 | +1.1 / 2.7 / 46 | +1.6 / 2.6 / 46 | +2.1 / 2.9 / 46 |
-| 24 h | +0.7 / 2.3 / 53 | +0.7 / 2.3 / 52 | +1.1 / 2.0 / 52 | +2.2 / 3.2 / 52 |
-| 48 h | +1.6 / 2.9 / 46 | +1.3 / 3.2 / 44 | +1.4 / 2.8 / 44 | +2.3 / 3.1 / 44 |
+| 12 h | +1.3 / 2.8 / 49 | +1.2 / 2.7 / 47 | +1.7 / 2.6 / 47 | +2.2 / 3.0 / 47 |
+| 24 h | +0.8 / 2.4 / 54 | +0.8 / 2.3 / 53 | +1.1 / 2.1 / 53 | +2.3 / 3.3 / 53 |
+| 48 h | +1.7 / 2.9 / 47 | +1.5 / 3.3 / 45 | +1.5 / 2.8 / 45 | +2.4 / 3.2 / 45 |
 | 72 h | +1.6 / 2.8 / 45 | +2.0 / 3.3 / 44 | +1.6 / 2.8 / 44 | +2.0 / 3.6 / 44 |
-| 96 h | +2.1 / 3.3 / 51 | +1.3 / 3.0 / 50 | +2.1 / 3.2 / 50 | +2.9 / 4.7 / 50 |
+| 96 h | +2.2 / 3.4 / 52 | +1.4 / 3.0 / 51 | +2.2 / 3.3 / 51 | +2.9 / 4.7 / 51 |
 | 120 h | +1.3 / 3.1 / 42 | +2.3 / 4.0 / 40 | +1.5 / 3.1 / 40 | +3.1 / 3.9 / 40 |
 | 144 h | +2.8 / 4.9 / 45 | +3.0 / 5.0 / 44 | +2.7 / 4.9 / 44 | +4.3 / 5.8 / 44 |
 
@@ -29,11 +29,11 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
 | 3 h | +8.1 / 8.1 / 40 | +8.1 / 8.1 / 40 | +7.6 / 7.6 / 40 | +9.6 / 9.7 / 40 |
-| 12 h | +8.4 / 8.4 / 48 | +8.0 / 8.0 / 46 | +8.5 / 8.5 / 46 | +9.5 / 9.6 / 46 |
-| 24 h | +8.3 / 8.4 / 53 | +8.3 / 8.3 / 52 | +7.9 / 7.9 / 52 | +11.7 / 11.9 / 52 |
-| 48 h | +8.4 / 8.4 / 46 | +7.7 / 7.7 / 44 | +8.3 / 8.3 / 44 | +11.1 / 11.2 / 44 |
+| 12 h | +8.6 / 8.6 / 49 | +8.3 / 8.3 / 47 | +8.7 / 8.7 / 47 | +9.8 / 9.9 / 47 |
+| 24 h | +8.6 / 8.6 / 54 | +8.5 / 8.5 / 53 | +8.1 / 8.1 / 53 | +12.0 / 12.2 / 53 |
+| 48 h | +8.7 / 8.7 / 47 | +8.0 / 8.0 / 45 | +8.6 / 8.6 / 45 | +11.4 / 11.5 / 45 |
 | 72 h | +8.0 / 8.1 / 45 | +7.6 / 7.8 / 44 | +8.1 / 8.1 / 44 | +9.5 / 10.4 / 44 |
-| 96 h | +10.2 / 10.7 / 51 | +6.8 / 7.2 / 50 | +10.7 / 11.3 / 50 | +11.4 / 12.4 / 50 |
+| 96 h | +10.3 / 10.8 / 52 | +7.0 / 7.4 / 51 | +10.8 / 11.4 / 51 | +11.5 / 12.5 / 51 |
 | 120 h | +10.6 / 10.6 / 42 | +7.9 / 8.9 / 40 | +10.7 / 10.9 / 40 | +11.5 / 11.8 / 40 |
 | 144 h | +13.0 / 13.2 / 45 | +9.6 / 10.2 / 44 | +13.0 / 13.3 / 44 | +13.1 / 13.6 / 44 |
 
@@ -56,6 +56,7 @@ Forecast and observation are both rated against wind 10 mph, gusts 15 mph and gu
 
 | Hour (UTC) | Observed wind / gust | Page used | UKMO | ECMWF | GFS | Models disagreed |
 |---|---|---|---|---|---|---|
+| 2026-12-01T04:00Z | 12 / 12 | 17.4 / 32.0 (UKMO) | 17.4 / 32.0 | 15.2 / 29.5 | 20.4 / 36.9 |  |
 | 2026-11-30T14:00Z | 16 / 28 | 16.1 / 29.8 (UKMO) | 16.1 / 29.8 | 16.2 / 30.4 | 21.5 / 34.0 |  |
 | 2026-11-28T15:00Z | 12 / 12 | 17.4 / 32.2 (UKMO) | 17.4 / 32.2 | 18.3 / 32.9 | 21.1 / 39.6 |  |
 | 2026-11-28T05:00Z | 12 / 12 | 12.5 / 23.9 (UKMO) | 12.5 / 23.9 | 13.3 / 23.9 | 20.0 / 35.3 | yes |
@@ -103,7 +104,6 @@ Forecast and observation are both rated against wind 10 mph, gusts 15 mph and gu
 | 2026-11-05T15:00Z | 10 / 10 | 8.7 / 17.0 (UKMO) | 8.7 / 17.0 | 10.3 / 19.2 | 12.0 / 16.3 |  |
 | 2026-11-05T07:00Z | 14 / 14 | 10.3 / 20.4 (UKMO) | 10.3 / 20.4 | 10.7 / 19.5 | 12.8 / 24.8 |  |
 | 2026-11-05T00:00Z | 13 / 13 | 10.3 / 20.1 (UKMO) | 10.3 / 20.1 | 10.5 / 18.3 | 14.1 / 26.2 |  |
-| 2026-11-04T19:00Z | 14 / 14 | 12.1 / 24.8 (UKMO) | 12.1 / 24.8 | 13.8 / 23.9 | 15.1 / 30.0 |  |
 
 ## Files
 
