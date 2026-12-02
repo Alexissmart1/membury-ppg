@@ -1,10 +1,10 @@
 # Forecast history report
 
-Private test report, not linked from the website. Generated 2026-12-01T06:47Z. Covers the last 30 days.
+Private test report, not linked from the website. Generated 2026-12-02T04:21Z. Covers the last 30 days.
 
 **Observations:** METARs from EGVN (RAF Brize Norton, about 30 km from Membury). Forecasts are for Membury, so some difference is expected from the distance alone. METAR wind is a 10-minute average at 10 m; gusts are only reported when they are significant, otherwise the average wind is used as the gust.
 
-**Forecast rows logged:** 746. **Matched with an observation:** 374. **Observations from EGVN:** 535.
+**Forecast rows logged:** 754. **Matched with an observation:** 376. **Observations from EGVN:** 540.
 
 
 ## Average wind: forecast error by distance ahead (mph)
@@ -16,8 +16,8 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | 3 h | +1.3 / 2.7 / 40 | +1.3 / 2.7 / 40 | +1.5 / 2.4 / 40 | +2.4 / 2.8 / 40 |
 | 12 h | +1.3 / 2.8 / 49 | +1.2 / 2.7 / 47 | +1.7 / 2.6 / 47 | +2.2 / 3.0 / 47 |
 | 24 h | +0.8 / 2.4 / 54 | +0.8 / 2.3 / 53 | +1.1 / 2.1 / 53 | +2.3 / 3.3 / 53 |
-| 48 h | +1.7 / 2.9 / 47 | +1.5 / 3.3 / 45 | +1.5 / 2.8 / 45 | +2.4 / 3.2 / 45 |
-| 72 h | +1.6 / 2.8 / 45 | +2.0 / 3.3 / 44 | +1.6 / 2.8 / 44 | +2.0 / 3.6 / 44 |
+| 48 h | +1.7 / 2.9 / 48 | +1.6 / 3.4 / 46 | +1.6 / 2.8 / 46 | +2.5 / 3.3 / 46 |
+| 72 h | +1.7 / 2.8 / 46 | +2.0 / 3.3 / 45 | +1.7 / 2.8 / 45 | +1.9 / 3.6 / 45 |
 | 96 h | +2.2 / 3.4 / 52 | +1.4 / 3.0 / 51 | +2.2 / 3.3 / 51 | +2.9 / 4.7 / 51 |
 | 120 h | +1.3 / 3.1 / 42 | +2.3 / 4.0 / 40 | +1.5 / 3.1 / 40 | +3.1 / 3.9 / 40 |
 | 144 h | +2.8 / 4.9 / 45 | +3.0 / 5.0 / 44 | +2.7 / 4.9 / 44 | +4.3 / 5.8 / 44 |
@@ -31,8 +31,8 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | 3 h | +8.1 / 8.1 / 40 | +8.1 / 8.1 / 40 | +7.6 / 7.6 / 40 | +9.6 / 9.7 / 40 |
 | 12 h | +8.6 / 8.6 / 49 | +8.3 / 8.3 / 47 | +8.7 / 8.7 / 47 | +9.8 / 9.9 / 47 |
 | 24 h | +8.6 / 8.6 / 54 | +8.5 / 8.5 / 53 | +8.1 / 8.1 / 53 | +12.0 / 12.2 / 53 |
-| 48 h | +8.7 / 8.7 / 47 | +8.0 / 8.0 / 45 | +8.6 / 8.6 / 45 | +11.4 / 11.5 / 45 |
-| 72 h | +8.0 / 8.1 / 45 | +7.6 / 7.8 / 44 | +8.1 / 8.1 / 44 | +9.5 / 10.4 / 44 |
+| 48 h | +8.9 / 8.9 / 48 | +8.3 / 8.3 / 46 | +8.8 / 8.8 / 46 | +11.7 / 11.8 / 46 |
+| 72 h | +8.2 / 8.2 / 46 | +7.7 / 7.9 / 45 | +8.2 / 8.3 / 45 | +9.5 / 10.4 / 45 |
 | 96 h | +10.3 / 10.8 / 52 | +7.0 / 7.4 / 51 | +10.8 / 11.4 / 51 | +11.5 / 12.5 / 51 |
 | 120 h | +10.6 / 10.6 / 42 | +7.9 / 8.9 / 40 | +10.7 / 10.9 / 40 | +11.5 / 11.8 / 40 |
 | 144 h | +13.0 / 13.2 / 45 | +9.6 / 10.2 / 44 | +13.0 / 13.3 / 44 | +13.1 / 13.6 / 44 |
