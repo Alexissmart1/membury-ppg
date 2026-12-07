@@ -1,10 +1,10 @@
 # Forecast history report
 
-Private test report, not linked from the website. Generated 2026-12-06T20:24Z. Covers the last 30 days.
+Private test report, not linked from the website. Generated 2026-12-07T02:30Z. Covers the last 30 days.
 
 **Observations:** METARs from EGVN (RAF Brize Norton, about 30 km from Membury). Forecasts are for Membury, so some difference is expected from the distance alone. METAR wind is a 10-minute average at 10 m; gusts are only reported when they are significant, otherwise the average wind is used as the gust.
 
-**Forecast rows logged:** 770. **Matched with an observation:** 347. **Observations from EGVN:** 516.
+**Forecast rows logged:** 769. **Matched with an observation:** 341. **Observations from EGVN:** 515.
 
 
 ## Average wind: forecast error by distance ahead (mph)
@@ -13,12 +13,12 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
-| 3 h | +2.3 / 2.9 / 32 | +2.3 / 2.9 / 32 | +2.3 / 2.7 / 32 | +2.7 / 3.1 / 32 |
-| 12 h | +2.1 / 3.0 / 42 | +2.0 / 2.9 / 40 | +2.2 / 3.0 / 40 | +2.7 / 3.2 / 40 |
-| 24 h | +1.4 / 2.5 / 44 | +1.3 / 2.5 / 43 | +1.6 / 2.3 / 43 | +2.8 / 3.8 / 43 |
-| 48 h | +2.4 / 3.0 / 41 | +2.4 / 3.3 / 39 | +2.3 / 2.9 / 39 | +3.1 / 3.7 / 39 |
-| 72 h | +1.8 / 2.9 / 42 | +2.1 / 3.5 / 41 | +1.8 / 3.0 / 41 | +2.2 / 3.7 / 41 |
-| 96 h | +2.2 / 3.3 / 53 | +1.3 / 3.0 / 52 | +2.1 / 3.3 / 52 | +2.7 / 4.7 / 52 |
+| 3 h | +2.3 / 2.9 / 32 | +2.3 / 2.9 / 32 | +2.3 / 2.8 / 32 | +2.7 / 3.1 / 32 |
+| 12 h | +2.2 / 3.0 / 43 | +2.0 / 2.9 / 41 | +2.2 / 2.9 / 41 | +2.7 / 3.2 / 41 |
+| 24 h | +1.4 / 2.6 / 43 | +1.4 / 2.5 / 42 | +1.7 / 2.4 / 42 | +2.8 / 3.8 / 42 |
+| 48 h | +2.4 / 3.0 / 40 | +2.4 / 3.3 / 38 | +2.3 / 2.9 / 38 | +3.1 / 3.7 / 38 |
+| 72 h | +1.8 / 2.9 / 41 | +2.1 / 3.6 / 40 | +1.8 / 3.0 / 40 | +2.2 / 3.8 / 40 |
+| 96 h | +2.4 / 3.6 / 49 | +1.2 / 3.1 / 48 | +2.3 / 3.5 / 48 | +2.6 / 4.8 / 48 |
 | 120 h | +1.2 / 3.0 / 45 | +2.2 / 3.8 / 43 | +1.3 / 3.0 / 43 | +3.0 / 3.7 / 43 |
 | 144 h | +2.6 / 4.7 / 48 | +2.8 / 4.8 / 47 | +2.6 / 4.7 / 47 | +3.9 / 5.5 / 47 |
 
@@ -28,12 +28,12 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
-| 3 h | +8.0 / 8.0 / 32 | +8.0 / 8.0 / 32 | +7.8 / 7.8 / 32 | +8.3 / 8.4 / 32 |
-| 12 h | +8.5 / 8.5 / 42 | +8.1 / 8.1 / 40 | +8.3 / 8.3 / 40 | +9.3 / 9.4 / 40 |
-| 24 h | +8.7 / 8.7 / 44 | +8.6 / 8.6 / 43 | +8.3 / 8.4 / 43 | +12.1 / 12.3 / 43 |
-| 48 h | +9.5 / 9.5 / 41 | +9.2 / 9.2 / 39 | +9.4 / 9.4 / 39 | +12.6 / 12.6 / 39 |
-| 72 h | +8.5 / 8.6 / 42 | +7.9 / 8.3 / 41 | +8.6 / 8.6 / 41 | +9.9 / 11.1 / 41 |
-| 96 h | +10.2 / 10.7 / 53 | +6.9 / 7.3 / 52 | +10.7 / 11.3 / 52 | +11.2 / 12.4 / 52 |
+| 3 h | +8.1 / 8.1 / 32 | +8.1 / 8.1 / 32 | +8.0 / 8.0 / 32 | +8.4 / 8.6 / 32 |
+| 12 h | +8.6 / 8.6 / 43 | +8.2 / 8.2 / 41 | +8.2 / 8.2 / 41 | +9.2 / 9.3 / 41 |
+| 24 h | +8.8 / 8.8 / 43 | +8.7 / 8.8 / 42 | +8.5 / 8.6 / 42 | +12.3 / 12.6 / 42 |
+| 48 h | +9.6 / 9.6 / 40 | +9.3 / 9.3 / 38 | +9.6 / 9.6 / 38 | +12.9 / 12.9 / 38 |
+| 72 h | +8.6 / 8.7 / 41 | +8.0 / 8.4 / 40 | +8.7 / 8.7 / 40 | +10.0 / 11.2 / 40 |
+| 96 h | +10.1 / 10.7 / 49 | +7.0 / 7.5 / 48 | +10.7 / 11.3 / 48 | +11.4 / 12.7 / 48 |
 | 120 h | +10.3 / 10.3 / 45 | +7.7 / 8.6 / 43 | +10.3 / 10.5 / 43 | +10.8 / 11.1 / 43 |
 | 144 h | +12.5 / 12.8 / 48 | +9.2 / 9.8 / 47 | +12.6 / 12.8 / 47 | +12.1 / 12.8 / 47 |
 
@@ -99,7 +99,6 @@ Forecast and observation are both rated against wind 10 mph, gusts 15 mph and gu
 | 2026-11-08T01:00Z | 2 / 2 | 4.3 / 7.6 (UKMO) | 4.3 / 7.6 | 2.1 / 3.4 | 1.4 / 1.6 |  |
 | 2026-11-07T21:00Z | 2 / 2 | 3.4 / 6.3 (UKMO) | 3.4 / 6.3 | 1.8 / 3.1 | 1.2 / 1.3 |  |
 | 2026-11-07T07:00Z | 3 / 3 | 1.3 / 2.9 (UKMO) | 1.3 / 2.9 | 2.7 / 5.6 | 0.5 / 0.7 |  |
-| 2026-11-07T00:00Z | 1 / 1 | 2.0 / 4.5 (UKMO) | 2.0 / 4.5 | 1.8 / 3.1 | 3.8 / 4.3 |  |
 
 ## Files
 
