@@ -1,10 +1,10 @@
 # Forecast history report
 
-Private test report, not linked from the website. Generated 2026-12-16T06:31Z. Covers the last 30 days.
+Private test report, not linked from the website. Generated 2026-12-16T17:55Z. Covers the last 30 days.
 
 **Observations:** METARs from EGVN (RAF Brize Norton, about 30 km from Membury). Forecasts are for Membury, so some difference is expected from the distance alone. METAR wind is a 10-minute average at 10 m; gusts are only reported when they are significant, otherwise the average wind is used as the gust.
 
-**Forecast rows logged:** 621. **Matched with an observation:** 202. **Observations from EGVN:** 403.
+**Forecast rows logged:** 617. **Matched with an observation:** 198. **Observations from EGVN:** 402.
 
 
 ## Average wind: forecast error by distance ahead (mph)
@@ -14,13 +14,13 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
 | 3 h | +2.7 / 3.2 / 14 | +2.7 / 3.2 / 14 | +3.5 / 3.7 / 14 | +3.3 / 3.6 / 14 |
-| 12 h | +2.9 / 3.2 / 29 | +2.9 / 3.2 / 28 | +3.2 / 3.6 / 28 | +4.3 / 4.5 / 28 |
-| 24 h | +1.3 / 2.3 / 26 | +1.2 / 2.3 / 25 | +2.2 / 2.6 / 25 | +4.3 / 4.8 / 25 |
-| 48 h | +4.2 / 4.2 / 18 | +3.9 / 4.4 / 16 | +4.0 / 4.1 / 16 | +5.3 / 5.7 / 16 |
-| 72 h | +3.4 / 3.9 / 26 | +2.8 / 4.5 / 25 | +3.5 / 4.0 / 25 | +2.8 / 4.8 / 25 |
-| 96 h | +3.4 / 4.3 / 32 | +1.4 / 3.4 / 31 | +3.3 / 4.2 / 31 | +3.2 / 5.4 / 31 |
+| 12 h | +2.9 / 3.3 / 28 | +2.9 / 3.3 / 27 | +3.2 / 3.6 / 27 | +4.2 / 4.5 / 27 |
+| 24 h | +1.2 / 2.3 / 25 | +1.2 / 2.3 / 25 | +2.2 / 2.6 / 25 | +4.3 / 4.8 / 25 |
+| 48 h | +4.5 / 4.6 / 19 | +4.2 / 4.6 / 17 | +4.4 / 4.5 / 17 | +5.3 / 5.6 / 17 |
+| 72 h | +3.2 / 3.7 / 25 | +2.2 / 4.0 / 24 | +3.3 / 3.8 / 24 | +2.5 / 4.6 / 24 |
+| 96 h | +3.2 / 4.1 / 31 | +1.3 / 3.4 / 30 | +3.1 / 4.0 / 30 | +3.0 / 5.3 / 30 |
 | 120 h | +1.2 / 3.0 / 28 | +2.7 / 4.6 / 26 | +1.4 / 2.9 / 26 | +4.1 / 4.9 / 26 |
-| 144 h | +2.7 / 4.6 / 29 | +2.1 / 4.2 / 28 | +2.6 / 4.5 / 28 | +4.0 / 5.7 / 28 |
+| 144 h | +2.6 / 4.5 / 28 | +2.1 / 4.3 / 27 | +2.4 / 4.4 / 27 | +3.4 / 5.2 / 27 |
 
 ## Gusts: forecast error by distance ahead (mph)
 
@@ -29,13 +29,13 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
 | 3 h | +9.1 / 9.1 / 14 | +9.1 / 9.1 / 14 | +10.3 / 10.3 / 14 | +10.9 / 10.9 / 14 |
-| 12 h | +10.0 / 10.0 / 29 | +9.9 / 9.9 / 28 | +10.1 / 10.1 / 28 | +12.5 / 12.5 / 28 |
-| 24 h | +9.6 / 9.6 / 26 | +9.6 / 9.6 / 25 | +10.4 / 10.4 / 25 | +16.0 / 16.0 / 25 |
-| 48 h | +13.3 / 13.3 / 18 | +12.7 / 12.7 / 16 | +13.5 / 13.5 / 16 | +18.3 / 18.3 / 16 |
-| 72 h | +11.7 / 11.7 / 26 | +9.4 / 10.0 / 25 | +11.9 / 11.9 / 25 | +11.1 / 12.6 / 25 |
-| 96 h | +11.4 / 12.7 / 32 | +7.2 / 8.5 / 31 | +11.5 / 13.0 / 31 | +12.0 / 13.7 / 31 |
+| 12 h | +10.2 / 10.2 / 28 | +10.0 / 10.0 / 27 | +10.1 / 10.1 / 27 | +12.5 / 12.5 / 27 |
+| 24 h | +9.6 / 9.6 / 25 | +9.6 / 9.6 / 25 | +10.4 / 10.4 / 25 | +16.0 / 16.0 / 25 |
+| 48 h | +13.8 / 13.8 / 19 | +12.9 / 12.9 / 17 | +14.1 / 14.1 / 17 | +18.1 / 18.1 / 17 |
+| 72 h | +11.5 / 11.5 / 25 | +8.5 / 9.1 / 24 | +11.7 / 11.7 / 24 | +10.5 / 12.1 / 24 |
+| 96 h | +11.2 / 12.6 / 31 | +7.2 / 8.4 / 30 | +11.3 / 12.9 / 30 | +11.8 / 13.5 / 30 |
 | 120 h | +11.9 / 12.0 / 28 | +8.8 / 10.1 / 26 | +11.5 / 11.8 / 26 | +12.4 / 12.8 / 26 |
-| 144 h | +13.5 / 13.8 / 29 | +8.2 / 9.0 / 28 | +13.6 / 14.0 / 28 | +13.4 / 14.5 / 28 |
+| 144 h | +13.4 / 13.7 / 28 | +8.4 / 9.1 / 27 | +13.5 / 13.9 / 27 | +12.3 / 13.5 / 27 |
 
 ## Ratings: did the page call it right? (daylight hours, wind and gust limits only)
 
@@ -43,13 +43,13 @@ Forecast and observation are both rated against wind 10 mph, gusts 15 mph and gu
 
 | Ahead | Hours | Same rating | Missed danger | Missed chance |
 |---|---|---|---|---|
-| 12 h | 11 | 18% | 0 (0%) | 5 (45%) |
-| 24 h | 10 | 50% | 0 (0%) | 3 (30%) |
+| 12 h | 10 | 20% | 0 (0%) | 5 (50%) |
+| 24 h | 9 | 56% | 0 (0%) | 2 (22%) |
 | 48 h | 4 | 50% | 0 (0%) | 2 (50%) |
-| 72 h | 8 | 25% | 0 (0%) | 6 (75%) |
-| 96 h | 9 | 33% | 1 (11%) | 5 (56%) |
+| 72 h | 7 | 29% | 0 (0%) | 5 (71%) |
+| 96 h | 8 | 38% | 1 (12%) | 4 (50%) |
 | 120 h | 9 | 56% | 0 (0%) | 2 (22%) |
-| 144 h | 9 | 56% | 0 (0%) | 4 (44%) |
+| 144 h | 8 | 62% | 0 (0%) | 3 (38%) |
 
 ## Recent hours, forecast made about a day ahead (mph)
 
@@ -80,7 +80,6 @@ Forecast and observation are both rated against wind 10 mph, gusts 15 mph and gu
 | 2026-11-18T04:00Z | 7 / 7 | 11.0 / 20.4 (UKMO) | 11.0 / 20.4 | 14.6 / 27.3 | 20.5 / 34.9 | yes |
 | 2026-11-17T10:00Z | 14 / 25 | 14.1 / 26.4 (UKMO) | 14.1 / 26.4 | 18.4 / 32.0 | 25.1 / 42.5 | yes |
 | 2026-11-17T02:00Z | 12 / 12 | 14.8 / 28.4 (UKMO) | 14.8 / 28.4 | 16.6 / 32.4 | 18.6 / 41.8 | yes |
-| 2026-11-16T10:00Z | 3 / 3 | 7.4 / 13.6 (Best match) | - / - | - / - | - / - |  |
 
 ## Files
 
