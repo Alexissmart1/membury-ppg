@@ -1,10 +1,10 @@
 # Forecast history report
 
-Private test report, not linked from the website. Generated 2026-12-18T19:43Z. Covers the last 30 days.
+Private test report, not linked from the website. Generated 2026-12-18T23:39Z. Covers the last 30 days.
 
 **Observations:** METARs from EGVN (RAF Brize Norton, about 30 km from Membury). Forecasts are for Membury, so some difference is expected from the distance alone. METAR wind is a 10-minute average at 10 m; gusts are only reported when they are significant, otherwise the average wind is used as the gust.
 
-**Forecast rows logged:** 638. **Matched with an observation:** 195. **Observations from EGVN:** 418.
+**Forecast rows logged:** 641. **Matched with an observation:** 199. **Observations from EGVN:** 418.
 
 
 ## Average wind: forecast error by distance ahead (mph)
@@ -13,14 +13,14 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
-| 3 h | +3.1 / 3.4 / 21 | +3.1 / 3.4 / 21 | +3.9 / 4.0 / 21 | +4.5 / 4.6 / 21 |
-| 12 h | +3.2 / 3.5 / 32 | +3.2 / 3.6 / 31 | +3.4 / 3.8 / 31 | +4.5 / 4.8 / 31 |
-| 24 h | +1.4 / 2.4 / 27 | +1.4 / 2.4 / 27 | +2.2 / 2.6 / 27 | +3.9 / 4.4 / 27 |
+| 3 h | +3.3 / 3.7 / 22 | +3.3 / 3.7 / 22 | +4.1 / 4.3 / 22 | +4.8 / 5.0 / 22 |
+| 12 h | +3.2 / 3.5 / 33 | +3.2 / 3.5 / 32 | +3.5 / 3.8 / 32 | +4.6 / 4.8 / 32 |
+| 24 h | +1.6 / 2.5 / 28 | +1.6 / 2.5 / 28 | +2.5 / 2.9 / 28 | +4.3 / 4.7 / 28 |
 | 48 h | +3.9 / 3.9 / 17 | +3.7 / 4.2 / 16 | +3.7 / 3.8 / 16 | +4.2 / 4.5 / 16 |
 | 72 h | +3.1 / 3.7 / 22 | +1.9 / 3.8 / 22 | +3.1 / 3.7 / 22 | +1.2 / 3.5 / 22 |
 | 96 h | +2.7 / 3.7 / 28 | +1.4 / 3.6 / 27 | +2.6 / 3.6 / 27 | +2.4 / 5.0 / 27 |
 | 120 h | +2.1 / 3.1 / 26 | +3.4 / 4.4 / 24 | +2.4 / 3.1 / 24 | +3.7 / 4.6 / 24 |
-| 144 h | +2.1 / 4.5 / 22 | +2.0 / 4.6 / 21 | +1.9 / 4.4 / 21 | +1.0 / 3.3 / 21 |
+| 144 h | +2.0 / 4.3 / 23 | +1.9 / 4.5 / 22 | +1.8 / 4.2 / 22 | +1.4 / 3.6 / 22 |
 
 ## Gusts: forecast error by distance ahead (mph)
 
@@ -28,14 +28,14 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
-| 3 h | +10.6 / 10.6 / 21 | +10.6 / 10.6 / 21 | +11.9 / 11.9 / 21 | +13.4 / 13.4 / 21 |
-| 12 h | +10.8 / 10.8 / 32 | +10.7 / 10.7 / 31 | +11.0 / 11.0 / 31 | +13.0 / 13.0 / 31 |
-| 24 h | +10.2 / 10.2 / 27 | +10.2 / 10.2 / 27 | +11.1 / 11.1 / 27 | +15.5 / 15.5 / 27 |
+| 3 h | +11.2 / 11.2 / 22 | +11.2 / 11.2 / 22 | +12.3 / 12.3 / 22 | +14.0 / 14.0 / 22 |
+| 12 h | +10.8 / 10.8 / 33 | +10.7 / 10.7 / 32 | +11.1 / 11.1 / 32 | +13.3 / 13.3 / 32 |
+| 24 h | +10.5 / 10.5 / 28 | +10.5 / 10.5 / 28 | +11.6 / 11.6 / 28 | +16.0 / 16.0 / 28 |
 | 48 h | +13.3 / 13.3 / 17 | +11.8 / 11.8 / 16 | +13.1 / 13.1 / 16 | +16.2 / 16.2 / 16 |
 | 72 h | +11.5 / 11.6 / 22 | +8.2 / 8.9 / 22 | +11.5 / 11.6 / 22 | +8.5 / 10.3 / 22 |
 | 96 h | +10.1 / 11.7 / 28 | +7.5 / 8.9 / 27 | +10.1 / 11.9 / 27 | +10.9 / 12.7 / 27 |
 | 120 h | +10.6 / 10.7 / 26 | +10.2 / 10.5 / 24 | +10.3 / 10.7 / 24 | +12.3 / 12.7 / 24 |
-| 144 h | +12.2 / 12.6 / 22 | +8.5 / 9.4 / 21 | +12.1 / 12.6 / 21 | +8.8 / 10.3 / 21 |
+| 144 h | +11.8 / 12.3 / 23 | +8.5 / 9.3 / 22 | +11.8 / 12.2 / 22 | +9.4 / 10.8 / 22 |
 
 ## Ratings: did the page call it right? (daylight hours, wind and gust limits only)
 
@@ -56,6 +56,7 @@ Forecast and observation are both rated against wind 10 mph, gusts 15 mph and gu
 
 | Hour (UTC) | Observed wind / gust | Page used | UKMO | ECMWF | GFS | Models disagreed |
 |---|---|---|---|---|---|---|
+| 2026-12-18T23:00Z | 9 / 9 | 14.1 / 25.7 (UKMO) | 14.1 / 25.7 | 19.2 / 34.0 | 22.2 / 37.1 | yes |
 | 2026-12-18T19:00Z | 8 / 8 | 8.1 / 14.8 (UKMO) | 8.1 / 14.8 | 11.0 / 18.3 | 11.8 / 29.1 | yes |
 | 2026-12-18T13:00Z | 9 / 9 | 9.8 / 18.3 (UKMO) | 9.8 / 18.3 | 10.6 / 20.4 | 14.3 / 24.6 |  |
 | 2026-12-18T06:00Z | 3 / 3 | 6.5 / 12.5 (UKMO) | 6.5 / 12.5 | 10.3 / 30.2 | 10.3 / 12.3 | yes |
