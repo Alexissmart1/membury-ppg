@@ -1,2 +1,3 @@
 logged_utc,logged_at,target_utc,target_time,lead_bucket_h,lead_h,daylight,used_model,used_wind,used_gust,used_level,gust_replaced,rain_chance,disagree,ukmo_wind,ukmo_gust,ecmwf_wind,ecmwf_gust,gfs_wind,gfs_gust
 2026-12-26T02:56Z,1798253804,2027-01-01T03:00Z,1798772400,144,144.05,0,ECMWF,14.6,31.3,2,0,12,1,14.3,24.6,14.6,31.3,8.2,20.8
+2026-12-26T09:48Z,1798278539,2027-01-01T10:00Z,1798797600,144,144.18,1,ECMWF,12.6,25.5,2,0,18,1,11.9,21.0,12.6,25.5,1.9,7.4
