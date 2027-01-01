@@ -1,10 +1,10 @@
 # Forecast history report
 
-Private test report, not linked from the website. Generated 2027-01-01T12:43Z. Covers the last 30 days.
+Private test report, not linked from the website. Generated 2027-01-01T20:51Z. Covers the last 30 days.
 
 **Observations:** METARs from EGVN (RAF Brize Norton, about 30 km from Membury). Forecasts are for Membury, so some difference is expected from the distance alone. METAR wind is a 10-minute average at 10 m; gusts are only reported when they are significant, otherwise the average wind is used as the gust.
 
-**Forecast rows logged:** 755. **Matched with an observation:** 349. **Observations from EGVN:** 505.
+**Forecast rows logged:** 749. **Matched with an observation:** 351. **Observations from EGVN:** 510.
 
 
 ## Average wind: forecast error by distance ahead (mph)
@@ -16,10 +16,10 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | 3 h | +3.4 / 3.5 / 45 | +3.4 / 3.5 / 45 | +4.4 / 4.5 / 45 | +5.5 / 5.6 / 45 |
 | 12 h | +3.3 / 3.6 / 50 | +3.3 / 3.6 / 50 | +4.1 / 4.2 / 50 | +5.3 / 5.4 / 50 |
 | 24 h | +3.5 / 3.7 / 49 | +3.5 / 3.7 / 49 | +4.8 / 4.9 / 49 | +5.8 / 5.8 / 49 |
-| 48 h | +5.1 / 5.3 / 45 | +4.4 / 4.9 / 45 | +5.1 / 5.3 / 45 | +5.8 / 5.8 / 45 |
+| 48 h | +5.2 / 5.3 / 46 | +4.4 / 4.9 / 46 | +5.2 / 5.3 / 46 | +5.9 / 5.9 / 46 |
 | 72 h | +5.0 / 5.0 / 43 | +4.4 / 5.0 / 43 | +5.0 / 5.0 / 43 | +5.0 / 5.6 / 43 |
 | 96 h | +4.9 / 5.4 / 41 | +3.6 / 5.5 / 41 | +4.9 / 5.4 / 41 | +3.8 / 5.3 / 41 |
-| 120 h | +4.7 / 5.3 / 40 | +3.8 / 5.3 / 40 | +4.7 / 5.3 / 40 | +4.9 / 5.4 / 40 |
+| 120 h | +4.7 / 5.3 / 41 | +3.8 / 5.3 / 41 | +4.7 / 5.3 / 41 | +4.9 / 5.3 / 41 |
 | 144 h | +3.2 / 5.3 / 36 | +3.9 / 5.3 / 36 | +3.2 / 5.3 / 36 | +3.2 / 5.6 / 36 |
 
 ## Gusts: forecast error by distance ahead (mph)
@@ -31,10 +31,10 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | 3 h | +12.7 / 12.9 / 45 | +12.7 / 12.9 / 45 | +14.1 / 14.3 / 45 | +18.4 / 18.4 / 45 |
 | 12 h | +12.4 / 12.5 / 50 | +12.4 / 12.5 / 50 | +13.9 / 13.9 / 50 | +17.4 / 17.4 / 50 |
 | 24 h | +13.1 / 13.1 / 49 | +13.1 / 13.1 / 49 | +15.1 / 15.1 / 49 | +19.6 / 19.6 / 49 |
-| 48 h | +15.5 / 15.5 / 45 | +12.9 / 12.9 / 45 | +15.5 / 15.5 / 45 | +18.9 / 18.9 / 45 |
+| 48 h | +15.5 / 15.5 / 46 | +13.0 / 13.0 / 46 | +15.5 / 15.5 / 46 | +19.0 / 19.0 / 46 |
 | 72 h | +14.8 / 14.8 / 43 | +12.4 / 13.1 / 43 | +14.8 / 14.8 / 43 | +17.3 / 17.9 / 43 |
 | 96 h | +11.8 / 12.8 / 41 | +10.8 / 13.4 / 41 | +11.8 / 13.0 / 41 | +15.7 / 17.3 / 41 |
-| 120 h | +14.0 / 14.9 / 40 | +11.4 / 13.0 / 40 | +13.8 / 14.7 / 40 | +16.7 / 17.2 / 40 |
+| 120 h | +14.0 / 14.9 / 41 | +11.3 / 12.9 / 41 | +13.9 / 14.8 / 41 | +16.7 / 17.1 / 41 |
 | 144 h | +15.9 / 16.4 / 36 | +12.4 / 12.9 / 36 | +15.8 / 16.3 / 36 | +14.9 / 16.5 / 36 |
 
 ## Ratings: did the page call it right? (daylight hours, wind and gust limits only)
