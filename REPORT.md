@@ -1,10 +1,10 @@
 # Forecast history report
 
-Private test report, not linked from the website. Generated 2027-01-01T03:45Z. Covers the last 30 days.
+Private test report, not linked from the website. Generated 2027-01-01T12:43Z. Covers the last 30 days.
 
 **Observations:** METARs from EGVN (RAF Brize Norton, about 30 km from Membury). Forecasts are for Membury, so some difference is expected from the distance alone. METAR wind is a 10-minute average at 10 m; gusts are only reported when they are significant, otherwise the average wind is used as the gust.
 
-**Forecast rows logged:** 753. **Matched with an observation:** 347. **Observations from EGVN:** 502.
+**Forecast rows logged:** 755. **Matched with an observation:** 349. **Observations from EGVN:** 505.
 
 
 ## Average wind: forecast error by distance ahead (mph)
@@ -14,13 +14,13 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
 | 3 h | +3.4 / 3.5 / 45 | +3.4 / 3.5 / 45 | +4.4 / 4.5 / 45 | +5.5 / 5.6 / 45 |
-| 12 h | +3.4 / 3.7 / 49 | +3.4 / 3.7 / 49 | +4.2 / 4.2 / 49 | +5.4 / 5.5 / 49 |
+| 12 h | +3.3 / 3.6 / 50 | +3.3 / 3.6 / 50 | +4.1 / 4.2 / 50 | +5.3 / 5.4 / 50 |
 | 24 h | +3.5 / 3.7 / 49 | +3.5 / 3.7 / 49 | +4.8 / 4.9 / 49 | +5.8 / 5.8 / 49 |
-| 48 h | +5.3 / 5.3 / 44 | +4.6 / 5.0 / 44 | +5.3 / 5.3 / 44 | +5.8 / 5.8 / 44 |
-| 72 h | +5.0 / 5.0 / 44 | +4.3 / 5.0 / 44 | +5.0 / 5.0 / 44 | +5.0 / 5.5 / 44 |
+| 48 h | +5.1 / 5.3 / 45 | +4.4 / 4.9 / 45 | +5.1 / 5.3 / 45 | +5.8 / 5.8 / 45 |
+| 72 h | +5.0 / 5.0 / 43 | +4.4 / 5.0 / 43 | +5.0 / 5.0 / 43 | +5.0 / 5.6 / 43 |
 | 96 h | +4.9 / 5.4 / 41 | +3.6 / 5.5 / 41 | +4.9 / 5.4 / 41 | +3.8 / 5.3 / 41 |
 | 120 h | +4.7 / 5.3 / 40 | +3.8 / 5.3 / 40 | +4.7 / 5.3 / 40 | +4.9 / 5.4 / 40 |
-| 144 h | +3.6 / 5.3 / 35 | +4.3 / 5.2 / 35 | +3.6 / 5.3 / 35 | +3.9 / 5.2 / 35 |
+| 144 h | +3.2 / 5.3 / 36 | +3.9 / 5.3 / 36 | +3.2 / 5.3 / 36 | +3.2 / 5.6 / 36 |
 
 ## Gusts: forecast error by distance ahead (mph)
 
@@ -29,13 +29,13 @@ Bias is forecast minus observed (positive = forecast too windy). MAE is the aver
 | Ahead | Page used (bias / MAE / n) | UKMO (bias / MAE / n) | ECMWF (bias / MAE / n) | GFS (bias / MAE / n) |
 |---|---|---|---|---|
 | 3 h | +12.7 / 12.9 / 45 | +12.7 / 12.9 / 45 | +14.1 / 14.3 / 45 | +18.4 / 18.4 / 45 |
-| 12 h | +12.3 / 12.4 / 49 | +12.3 / 12.4 / 49 | +13.8 / 13.8 / 49 | +17.5 / 17.5 / 49 |
+| 12 h | +12.4 / 12.5 / 50 | +12.4 / 12.5 / 50 | +13.9 / 13.9 / 50 | +17.4 / 17.4 / 50 |
 | 24 h | +13.1 / 13.1 / 49 | +13.1 / 13.1 / 49 | +15.1 / 15.1 / 49 | +19.6 / 19.6 / 49 |
-| 48 h | +15.8 / 15.8 / 44 | +13.2 / 13.2 / 44 | +15.8 / 15.8 / 44 | +19.0 / 19.0 / 44 |
-| 72 h | +14.8 / 14.9 / 44 | +12.4 / 13.1 / 44 | +14.8 / 14.9 / 44 | +17.1 / 17.7 / 44 |
+| 48 h | +15.5 / 15.5 / 45 | +12.9 / 12.9 / 45 | +15.5 / 15.5 / 45 | +18.9 / 18.9 / 45 |
+| 72 h | +14.8 / 14.8 / 43 | +12.4 / 13.1 / 43 | +14.8 / 14.8 / 43 | +17.3 / 17.9 / 43 |
 | 96 h | +11.8 / 12.8 / 41 | +10.8 / 13.4 / 41 | +11.8 / 13.0 / 41 | +15.7 / 17.3 / 41 |
 | 120 h | +14.0 / 14.9 / 40 | +11.4 / 13.0 / 40 | +13.8 / 14.7 / 40 | +16.7 / 17.2 / 40 |
-| 144 h | +16.2 / 16.7 / 35 | +12.7 / 13.3 / 35 | +16.1 / 16.6 / 35 | +15.7 / 16.6 / 35 |
+| 144 h | +15.9 / 16.4 / 36 | +12.4 / 12.9 / 36 | +15.8 / 16.3 / 36 | +14.9 / 16.5 / 36 |
 
 ## Ratings: did the page call it right? (daylight hours, wind and gust limits only)
 
@@ -44,13 +44,13 @@ Forecast and observation are both rated against wind 10 mph, gusts 15 mph and gu
 | Ahead | Hours | Same rating | Missed danger | Missed chance |
 |---|---|---|---|---|
 | 3 h | 6 | 33% | 0 (0%) | 2 (33%) |
-| 12 h | 22 | 18% | 0 (0%) | 11 (50%) |
+| 12 h | 23 | 22% | 0 (0%) | 11 (48%) |
 | 24 h | 11 | 0% | 0 (0%) | 8 (73%) |
-| 48 h | 11 | 36% | 0 (0%) | 7 (64%) |
+| 48 h | 12 | 42% | 0 (0%) | 7 (58%) |
 | 72 h | 10 | 30% | 0 (0%) | 5 (50%) |
 | 96 h | 11 | 36% | 0 (0%) | 5 (45%) |
 | 120 h | 8 | 38% | 0 (0%) | 3 (38%) |
-| 144 h | 8 | 38% | 0 (0%) | 3 (38%) |
+| 144 h | 9 | 44% | 0 (0%) | 3 (33%) |
 
 ## Recent hours, forecast made about a day ahead (mph)
 
